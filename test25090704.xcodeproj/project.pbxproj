@@ -10,6 +10,9 @@
 		A9F5D65B2E6D790000842915 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D65A2E6D790000842915 /* AppDelegate.swift */; };
 		A9F5D65D2E6D790000842915 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D65C2E6D790000842915 /* SceneDelegate.swift */; };
 		A9F5D65F2E6D790000842915 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D65E2E6D790000842915 /* ViewController.swift */; };
+		4D391339F53460CB9A07E1A /* DataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 996F81176392D38B2B96B79 /* DataModels.swift */; };
+		147D109B80B14D06BAE790F /* JSONTutorialManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414327873DC404A8BD78CCC /* JSONTutorialManager.swift */; };
+		0F6F202F1A894535A029504 /* ViewController+UI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E02239F44EDF4947A6E82B5 /* ViewController+UI.swift */; };
 		A9F5D6622E6D790000842915 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A9F5D6602E6D790000842915 /* Main.storyboard */; };
 		A9F5D6642E6D790100842915 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9F5D6632E6D790100842915 /* Assets.xcassets */; };
 		A9F5D6672E6D790100842915 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A9F5D6652E6D790100842915 /* LaunchScreen.storyboard */; };
@@ -20,6 +23,9 @@
 		A9F5D65A2E6D790000842915 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A9F5D65C2E6D790000842915 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		A9F5D65E2E6D790000842915 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		996F81176392D38B2B96B79 /* DataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataModels.swift; sourceTree = "<group>"; };
+		414327873DC404A8BD78CCC /* JSONTutorialManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONTutorialManager.swift; sourceTree = "<group>"; };
+		E02239F44EDF4947A6E82B5 /* ViewController+UI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController+UI.swift"; sourceTree = "<group>"; };
 		A9F5D6612E6D790000842915 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		A9F5D6632E6D790100842915 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A9F5D6662E6D790100842915 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -59,6 +65,9 @@
 				A9F5D65A2E6D790000842915 /* AppDelegate.swift */,
 				A9F5D65C2E6D790000842915 /* SceneDelegate.swift */,
 				A9F5D65E2E6D790000842915 /* ViewController.swift */,
+				996F81176392D38B2B96B79 /* DataModels.swift */,
+				414327873DC404A8BD78CCC /* JSONTutorialManager.swift */,
+				E02239F44EDF4947A6E82B5 /* ViewController+UI.swift */,
 				A9F5D6602E6D790000842915 /* Main.storyboard */,
 				A9F5D6632E6D790100842915 /* Assets.xcassets */,
 				A9F5D6652E6D790100842915 /* LaunchScreen.storyboard */,
@@ -139,6 +148,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				A9F5D65F2E6D790000842915 /* ViewController.swift in Sources */,
+				4D391339F53460CB9A07E1A /* DataModels.swift in Sources */,
+				147D109B80B14D06BAE790F /* JSONTutorialManager.swift in Sources */,
+				0F6F202F1A894535A029504 /* ViewController+UI.swift in Sources */,
 				A9F5D65B2E6D790000842915 /* AppDelegate.swift in Sources */,
 				A9F5D65D2E6D790000842915 /* SceneDelegate.swift in Sources */,
 			);
